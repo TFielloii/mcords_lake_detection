@@ -1,0 +1,20 @@
+# Raw datasets — too large for GitHub
+Datasets/
+
+# Pre-computed flight data — 65 MB, regenerate with true_lake()
+IRMCR1B_df_lake.csv
+
+# External tutorials (not part of this project)
+NSIDC-Data-Tutorials-main/
+
+# PowerPoint files
+*.pptx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
